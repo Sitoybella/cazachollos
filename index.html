@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CazaChollos · Ofertas verificadas</title>
+  <meta name="description" content="CazaChollos: las mejores ofertas verificadas por categoría. Gratis y sin registro. Algunos enlaces incluyen afiliación." />
+  <meta name="theme-color" content="#059669" />
+  <meta property="og:title" content="CazaChollos · Ofertas verificadas" />
+  <meta property="og:description" content="Ahorra hoy con ofertas reales. Instalación opcional como app (PWA)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=1200" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E💸%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root{
+      --bg1:#f8fafc; --bg2:#eef2f6; --text:#0f172a; --muted:#64748b; --brand:#059669; --brand-2:#047857;
+      --card:#ffffff; --border:#e2e8f0; --rose:#f43f5e; --shadow: 0 10px 20px rgba(2,6,23,.06);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji","Segoe UI Emoji"; color:var(--text); background:linear-gradient(180deg,var(--bg1),var(--bg2));}
+    .container{max-width:1100px;margin:0 auto;padding:12px}
+    header{position:sticky;top:0;z-index:10;backdrop-filter:saturate(180%) blur(8px);background:rgba(255,255,255,.72);border-bottom:1px solid var(--border)}
+    .row{display:grid;grid-template-columns:1fr;gap:10px}
+    .controls{display:grid;grid-template-columns:1fr 140px;gap:10px}
+    @media (min-width:640px){.controls{grid-template-columns:1fr 220px}}
+    h1{font-size:24px;margin:0;font-weight:800;letter-spacing:-.3px}
+    .badge{font-size:12px;color:#334155}
+    input,select,button{font:inherit}
+    input,select{padding:10px 12px;border:1px solid var(--border);border-radius:14px;outline:none;background:#fff}
+    input:focus,select:focus{box-shadow:0 0 0 3px rgba(5,150,105,.25);border-color:#86efac}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px}
+    @media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+    .imgbox{position:relative;height:180px;overflow:hidden}
+    .imgbox img{width:100%;height:100%;object-fit:cover;display:block}
+    .discount{position:absolute;top:10px;left:10px;background:var(--brand);color:#fff;border-radius:999px;padding:4px 10px;font-weight:700;font-size:12px}
+    .content{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+    .title{font-weight:700;line-height:1.2}
+    .meta{display:flex;align-items:center;justify-content:space-between}
+    .pill{font-size:12px;background:#f1f5f9;color:#0f172a;padding:4px 8px;border-radius:999px}
+    .merchant{font-size:12px;color:var(--muted)}
+    .price{display:flex;align-items:baseline;gap:8px}
+    .price .now{color:var(--brand-2);font-weight:800}
+    .price .old{text-decoration:line-through;color:#94a3b8}
+    .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:14px;padding-top:0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#111827;color:#fff;border:none;border-radius:14px;padding:10px 12px;cursor:pointer}
+    .btn:hover{opacity:.95}
+    .btn.secondary{background:#e5e7eb;color:#0f172a}
+    .heart{font-size:18px;color:#e2e8f0;cursor:pointer}
+    .heart.active{color:var(--rose)}
+    .empty{height:40vh;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#475569}
+    .cta{margin-top:16px;border:1px dashed #86efac;background:#ecfdf5;color:#064e3b;padding:14px;border-radius:16px}
+    footer{color:#64748b;text-align:center;padding:24px}
+    .small{font-size:12px}
+  </style>
+  <!--
+  =====================================
+  CazaChollos – Página web 100% gratuita
+  =====================================
+  Cómo usar SIN conocimientos:
+  1) Reemplaza tus IDs de afiliado en window.CONFIG (líneas de abajo) donde dice TU_ID_...
+  2) Edita el listado window.DEALS para añadir tus ofertas (título, precios, imagen, enlace de afiliado).
+  3) Sube este archivo como "index.html" a GitHub (repo público) y activa GitHub Pages.
+     - GitHub -> New repository -> Add file -> Create new file -> nombre: index.html -> pega este contenido -> Commit.
+     - Settings -> Pages -> "Deploy from a branch" -> Branch: main, Folder: / (root).
+     - Espera a que aparezca la URL. ¡Listo!
+  4) Comparte tu URL en redes y grupos. 🎉
+  Opcional PWA (instalable): añade manifest.json y un service worker (comentado al final del archivo).
+  Disclaimer legal: indica que algunos enlaces pueden generar comisión de afiliado sin coste para el usuario.
+  -->
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="row" style="grid-template-columns:auto 1fr auto;align-items:center;gap:10px">
+        <div style="font-size:28px">💸</div>
+        <div>
+          <h1>CazaChollos</h1>
+          <div class="badge">MVP · web gratis · afiliados</div>
+        </div>
+        <div class="small" id="installHint" style="text-align:right;color:#64748b"></div>
+      </div>
+      <div class="controls" style="margin:12px 0 10px">
+        <input id="search" placeholder="Buscar: auriculares, lámpara, hotel…" />
+        <select id="category"></select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="grid" class="grid" aria-live="polite"></section>
+
+    <div class="cta">
+      <div style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+        <div>
+          <strong>¿Quieres publicar una oferta?</strong>
+          <div class="small">Envíame por WhatsApp el enlace de afiliado y la info. Yo la reviso y la subo.</div>
+        </div>
+        <a id="whatsLink" class="btn" style="background:var(--brand)" target="_blank" rel="noreferrer">
+          Mandar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="small">*Los precios y disponibilidad pueden cambiar. Algunos enlaces generan comisión de afiliado sin coste para ti.</div>
+    <div class="small" style="margin-top:8px">Hecho con ❤ · Publica gratis en GitHub Pages · © <span id="year"></span> CazaChollos</div>
+  </footer>
+
+  <template id="card-tpl">
+    <article class="card">
+      <div class="imgbox">
+        <img alt="" />
+        <div class="discount"></div>
+      </div>
+      <div class="content">
+        <div style="display:flex;gap:8px;align-items:flex-start">
+          <div class="title" style="flex:1"></div>
+          <div class="heart" title="Favorito">🤍</div>
+        </div>
+        <div class="price">
+          <div class="now"></div>
+          <div class="old"></div>
+        </div>
+        <div class="meta">
+          <div class="pill"></div>
+          <div class="merchant"></div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn go">Ir a la oferta</button>
+        <button class="btn secondary share">Compartir</button>
+      </div>
+    </article>
+  </template>
+
+  <script>
+    // ===========================
+    // 1) CONFIGURA TUS AFILIADOS
+    // ===========================
+    window.CONFIG = {
+      affiliates: {
+        Amazon: { tag: "TU_TAG_AMAZON" },
+        AliExpress: { tracking: "TU_TRACKING_ALIEXPRESS" },
+        Booking: { aid: "TU_AID_BOOKING" },
+        Eventbrite: { aff: "TU_AFF_EVENTBRITE" }
+      },
+      utm: { source: "cazachollos", medium: "web", campaign: "deal_click" }
+    };
+
+    // =====================================
+    // 2) EDITA AQUÍ TU LISTADO DE OFERTAS
+    // =====================================
+    window.DEALS = [
+      {
+        id: "1",
+        title: "Auriculares Bluetooth con cancelación de ruido",
+        price: 19.99,
+        originalPrice: 39.99,
+        merchant: "Amazon",
+        category: "Electrónica",
+        image: "https://images.unsplash.com/photo-1518441902110-6221ffb37ff7?w=1200&auto=format&fit=crop",
+        // Usa tu link con tag o deja el placeholder y se intentará sustituir por CONFIG.affiliates
+        url: "https://www.amazon.es/s?k=auriculares&tag=TU_TAG_AMAZON"
+      },
+      {
+        id: "2",
+        title: "Lámpara LED táctil de mesita",
+        price: 12.5,
+        originalPrice: 25.0,
+        merchant: "AliExpress",
+        category: "Hogar",
+        image: "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=1200&auto=format&fit=crop",
+        url: "https://s.click.aliexpress.com/e/_DEMO?aff_fcid=TU_TRACKING_ALIEXPRESS"
+      },
+      {
+        id: "3",
+        title: "Fin de semana en hotel 4★ (2 noches)",
+        price: 89.0,
+        originalPrice: 129.0,
+        merchant: "Booking",
+        category: "Viajes",
+        image: "https://images.unsplash.com/photo-1501117716987-c8e2a3fd6b5f?w=1200&auto=format&fit=crop",
+        url: "https://www.booking.com/index.es.html?aid=TU_AID_BOOKING"
+      },
+      {
+        id: "4",
+        title: "Entradas 2x1 para evento online",
+        price: 9.99,
+        originalPrice: 19.99,
+        merchant: "Eventbrite",
+        category: "Ocio",
+        image: "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=1200&auto=format&fit=crop",
+        url: "https://www.eventbrite.es/d/online/all-events/?aff=TU_AFF_EVENTBRITE"
+      }
+    ];
+
+    // =====================
+    // 3) LÓGICA DE LA APP
+    // =====================
+    const $ = (sel, root=document) => root.querySelector(sel);
+    const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
+    const fmt = n => new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR',maximumFractionDigits:2}).format(n);
+    const pct = (p,o) => Math.max(0, Math.round(((o - p) / o) * 100));
+
+    const favorites = {
+      key: 'favorites',
+      read(){ try { return JSON.parse(localStorage.getItem(this.key))||{} } catch { return {} } },
+      write(v){ try { localStorage.setItem(this.key, JSON.stringify(v)) } catch{} }
+    }
+
+    function buildAffiliateURL(raw, merchant){
+      const url = new URL(raw, location.origin);
+      const cfg = (window.CONFIG.affiliates||{})[merchant]||{};
+      // intentos simples de sustitución si el usuario dejó placeholders
+      if(merchant==='Amazon' && cfg.tag){
+        if(url.searchParams.has('tag')) url.searchParams.set('tag', cfg.tag);
+        else if(url.toString().includes('TU_TAG_AMAZON')) return raw.replace('TU_TAG_AMAZON', cfg.tag);
+      }
+      if(merchant==='AliExpress' && cfg.tracking){
+        if(url.toString().includes('TU_TRACKING_ALIEXPRESS')) return raw.replace('TU_TRACKING_ALIEXPRESS', cfg.tracking);
+      }
+      if(merchant==='Booking' && cfg.aid){
+        if(url.searchParams.has('aid')) url.searchParams.set('aid', cfg.aid);
+        else if(url.toString().includes('TU_AID_BOOKING')) return raw.replace('TU_AID_BOOKING', cfg.aid);
+      }
+      if(merchant==='Eventbrite' && cfg.aff){
+        if(url.searchParams.has('aff')) url.searchParams.set('aff', cfg.aff);
+        else if(url.toString().includes('TU_AFF_EVENTBRITE')) return raw.replace('TU_AFF_EVENTBRITE', cfg.aff);
+      }
+      // añade UTMs
+      const {utm={}} = window.CONFIG;
+      if(utm.source) url.searchParams.set('utm_source', utm.source);
+      if(utm.medium) url.searchParams.set('utm_medium', utm.medium);
+      if(utm.campaign) url.searchParams.set('utm_campaign', utm.campaign);
+      return url.toString();
+    }
+
+    function categories(deals){
+      return ['Todas', ...Array.from(new Set(deals.map(d=>d.category)))];
+    }
+
+    function render(){
+      const grid = $('#grid');
+      grid.innerHTML='';
+      const q = $('#search').value.trim().toLowerCase();
+      const cat = $('#category').value;
+      const favs = favorites.read();
+      const list = window.DEALS
+        .filter(d => cat==='Todas' ? true : d.category===cat)
+        .filter(d => d.title.toLowerCase().includes(q))
+        .sort((a,b)=> pct(b.price,b.originalPrice) - pct(a.price,a.originalPrice));
+
+      if(list.length===0){
+        const div=document.createElement('div');
+        div.className='empty';
+        div.innerHTML='<div style="font-size:48px">🔎</div><div><strong>No hay resultados</strong></div><div class="small">Prueba otra búsqueda o cambia de categoría.</div>';
+        grid.appendChild(div);
+        return;
+      }
+
+      for(const deal of list){
+        const tpl = $('#card-tpl').content.cloneNode(true);
+        const img = $('img', tpl); img.src=deal.image; img.alt=deal.title;
+        $('.discount', tpl).textContent = '-' + pct(deal.price, deal.originalPrice) + '%';
+        $('.title', tpl).textContent = deal.title;
+        $('.now', tpl).textContent = fmt(deal.price);
+        $('.old', tpl).textContent = fmt(deal.originalPrice);
+        $('.pill', tpl).textContent = deal.category;
+        $('.merchant', tpl).textContent = deal.merchant;
+
+        const heart = $('.heart', tpl);
+        if(favs[deal.id]) heart.classList.add('active'), heart.textContent='❤️';
+        heart.addEventListener('click', ()=>{
+          const map = favorites.read();
+          map[deal.id] = !map[deal.id];
+          favorites.write(map);
+          render();
+        });
+
+        $('.go', tpl).addEventListener('click', ()=>{
+          const link = buildAffiliateURL(deal.url, deal.merchant);
+          window.open(link, '_blank');
+        });
+
+        $('.share', tpl).addEventListener('click', async ()=>{
+          const link = buildAffiliateURL(deal.url, deal.merchant);
+          const payload = { title: deal.title, text: `${deal.title} por ${fmt(deal.price)}`, url: link };
+          try{
+            if(navigator.share){ await navigator.share(payload) }
+            else{ await navigator.clipboard.writeText(`${deal.title} ${link}`); alert('¡Enlace copiado!') }
+          }catch(e){ alert('No se pudo compartir: '+(e.message||e)) }
+        });
+
+        grid.appendChild(tpl);
+      }
+    }
+
+    function init(){
+      // año en footer
+      $('#year').textContent = new Date().getFullYear();
+      // categorías
+      const catSel = $('#category');
+      for(const c of categories(window.DEALS)){
+        const opt = document.createElement('option'); opt.value=c; opt.textContent=c; catSel.appendChild(opt);
+      }
+      // listeners
+      $('#search').addEventListener('input', render);
+      $('#category').addEventListener('change', render);
+      // whatsapp CTA
+      const text = encodeURIComponent(
+        'Quiero publicar una oferta en CazaChollos:%0A%0ATítulo:%0APrecio:%0APrecio original:%0AComercio (Amazon/AliExpress/...):%0ACategoría:%0AEnlace de afiliado (con mi tag):%0AImagen (URL):'
+      );
+      $('#whatsLink').href = `https://wa.me/?text=${text}`;
+      // hint de instalación (si PWA en futuro)
+      $('#installHint').textContent = 'Consejo: añade a tu pantalla de inicio desde el navegador';
+      // primera pintura
+      render();
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+
+  <!--
+  ============================
+  OPCIONAL: convertir en PWA
+  ============================
+  1) Crea un archivo manifest.json en la raíz con:
+  {
+    "name": "CazaChollos",
+    "short_name": "Chollos",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#059669",
+    "icons": [
+      {"src":"/icon-192.png","sizes":"192x192","type":"image/png"},
+      {"src":"/icon-512.png","sizes":"512x512","type":"image/png"}
+    ]
+  }
+  2) En el <head> añade: <link rel="manifest" href="/manifest.json">
+  3) Crea service-worker.js para cache estático y regístralo con navigator.serviceWorker.register('/service-worker.js')
+  (Puedes buscar "workbox" o usar ejemplos sencillos de cache first.)
+  -->
+</body>
+</html>
